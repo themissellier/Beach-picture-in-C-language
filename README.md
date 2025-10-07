@@ -66,3 +66,7 @@ Custom pixel-level drawing functions
 
 ## 📸 Result
 <p align="center"> <img src="Beach.jpg" alt="Generated beach scene" width="30%"> </p>
+
+
+## 
+Here you can find more of my projects : https://github.com/themissellier/My-projects
